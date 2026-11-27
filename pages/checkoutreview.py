@@ -11,6 +11,15 @@ class Checkoutreview:
         self._totalpricecheck = page.get_by_text("Price Total",exact=True)
         self._finaltotalcheck = page.locator(".summary_total_label")
         self._finishCTAcheck = page.locator("#finish")
+        self._quantityvaluecheck = page.locator(".cart_quantity")
+        self._descriptionvaluecheck = page.locator(".inventory_item_desc")
+        self._paymentdescriptioncheck = page.locator('[data-test="payment-info-value"]')
+        self._shippinginformationvaluecheck = page.locator('[data-test="shipping-info-value"]')
+        
+
+
+
+
 
     def quantityavailable(self):
         assert self._quantitycheck.inner_text() == "QTY"

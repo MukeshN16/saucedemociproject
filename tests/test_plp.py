@@ -7,7 +7,6 @@ def test_plpaddtocart(startsaucedemo):
     login = Login(startsaucedemo)
     login.standarduserlogin()
     plp = PLP(startsaucedemo)
-    plp.addtocart() 
-    plp.removetocart()
     plp.addtocart()
+    plp.addmultipleproduct()
     plp.minicarticonclick()
